@@ -45,7 +45,7 @@
     "state": "offline",
     "member_since": "July 6, 2017",
     "privacy": "public",
-    "as_of": "2026-12-07",
+    "as_of": "2026-12-08",
     "level": 18,
     "games": 108,
     "badges": 13
@@ -53,7 +53,7 @@
   "bangumi": {
     "username": "hxwd94666",
     "url": "https://bgm.tv/user/hxwd94666",
-    "as_of": "2026-12-07",
+    "as_of": "2026-12-08",
     "subject_type": 2,
     "counts": {
       "1": 4,
@@ -78,7 +78,7 @@
     "level": 6
   },
   "star_growth": {
-    "as_of": "2026-12-07",
+    "as_of": "2026-12-08",
     "timezone": "GitHub-defined day buckets",
     "basis": "daily_star_count_snapshots",
     "daily_by_repo": {
@@ -203,10 +203,6 @@
     "received_30d": 2,
     "points_30d": [
       {
-        "date": "2026-11-08",
-        "count": 336
-      },
-      {
         "date": "2026-11-09",
         "count": 336
       },
@@ -320,6 +316,10 @@
       },
       {
         "date": "2026-12-07",
+        "count": 338
+      },
+      {
+        "date": "2026-12-08",
         "count": 338
       }
     ]
@@ -2330,28 +2330,30 @@
   "refresh": {
     "github": {
       "status": "stale",
-      "attempted_at": "2026-12-07T15:21:17+00:00",
-      "error": "RuntimeError: GraphQL: Something went wrong while executing your query on 2026-12-07T15:21:28Z. Please include `688B:31EA50:35AE1A:98C037:6B16CEEF` when reporting this issue."
+      "attempted_at": "2026-12-08T15:29:56+00:00",
+      "error": "RuntimeError: GraphQL: Something went wrong while executing your query on 2026-12-08T15:30:06Z. Please include `0405:1480C8:10F3B33:3086137:6B182275` when reporting this issue."
     },
     "community": {
-      "status": "fresh",
-      "attempted_at": "2026-12-07T15:21:28+00:00"
+      "status": "stale",
+      "attempted_at": "2026-12-08T15:30:06+00:00",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
     },
     "star_growth": {
       "status": "fresh",
-      "attempted_at": "2026-12-07T15:21:33+00:00"
+      "attempted_at": "2026-12-08T15:30:13+00:00"
     },
     "steam": {
       "status": "fresh",
-      "attempted_at": "2026-12-07T15:21:33+00:00"
+      "attempted_at": "2026-12-08T15:30:13+00:00"
     },
     "bangumi": {
       "status": "fresh",
-      "attempted_at": "2026-12-07T15:21:33+00:00"
+      "attempted_at": "2026-12-08T15:30:13+00:00"
     },
     "bilibili": {
-      "status": "fresh",
-      "attempted_at": "2026-12-07T15:21:34+00:00"
+      "status": "stale",
+      "attempted_at": "2026-12-08T15:30:14+00:00",
+      "error": "AssertionError: Bilibili rejected anonymous request"
     }
   }
 }
