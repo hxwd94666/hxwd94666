@@ -37,7 +37,7 @@
     "prs_merged": 11,
     "prs_closed_unmerged": 3
   },
-  "community_as_of": "2026-12-07",
+  "community_as_of": "2026-12-10",
   "steam": {
     "id": "76561198402274250",
     "url": "https://steamcommunity.com/profiles/76561198402274250/",
@@ -45,7 +45,7 @@
     "state": "offline",
     "member_since": "July 6, 2017",
     "privacy": "public",
-    "as_of": "2026-12-08",
+    "as_of": "2026-12-10",
     "level": 18,
     "games": 108,
     "badges": 13
@@ -53,32 +53,32 @@
   "bangumi": {
     "username": "hxwd94666",
     "url": "https://bgm.tv/user/hxwd94666",
-    "as_of": "2026-12-08",
+    "as_of": "2026-12-10",
     "subject_type": 2,
     "counts": {
       "1": 4,
       "2": 24,
-      "3": 9,
+      "3": 10,
       "4": 3,
-      "5": 9
+      "5": 10
     },
-    "total": 49
+    "total": 51
   },
   "bilibili": {
     "uid": "436632831",
     "url": "https://space.bilibili.com/436632831",
     "name": "\u98de\u884c\u5e93\u51af",
     "avatar_url": "https://i0.hdslb.com/bfs/face/21e43b46de5baef42ee4b65a032e4895bae5da7b.jpg",
-    "as_of": "2026-12-07",
+    "as_of": "2026-12-10",
     "source": "anonymous_public_api",
-    "followers": 1163,
+    "followers": 1167,
     "following": 41,
     "videos": 31,
-    "likes": 22177,
+    "likes": 22185,
     "level": 6
   },
   "star_growth": {
-    "as_of": "2026-12-08",
+    "as_of": "2026-12-10",
     "timezone": "GitHub-defined day buckets",
     "basis": "daily_star_count_snapshots",
     "daily_by_repo": {
@@ -203,14 +203,6 @@
     "received_30d": 2,
     "points_30d": [
       {
-        "date": "2026-11-09",
-        "count": 336
-      },
-      {
-        "date": "2026-11-10",
-        "count": 336
-      },
-      {
         "date": "2026-11-11",
         "count": 336
       },
@@ -320,6 +312,14 @@
       },
       {
         "date": "2026-12-08",
+        "count": 338
+      },
+      {
+        "date": "2026-12-09",
+        "count": 338
+      },
+      {
+        "date": "2026-12-10",
         "count": 338
       }
     ]
@@ -2330,30 +2330,28 @@
   "refresh": {
     "github": {
       "status": "stale",
-      "attempted_at": "2026-12-08T15:29:56+00:00",
-      "error": "RuntimeError: GraphQL: Something went wrong while executing your query on 2026-12-08T15:30:06Z. Please include `0405:1480C8:10F3B33:3086137:6B182275` when reporting this issue."
+      "attempted_at": "2026-12-09T17:55:13+00:00",
+      "error": "RuntimeError: GraphQL: Something went wrong while executing your query on 2026-12-09T17:55:24Z. Please include `88AB:12831E:20EB82:5D9946:6B199603` when reporting this issue."
     },
     "community": {
-      "status": "stale",
-      "attempted_at": "2026-12-08T15:30:06+00:00",
-      "error": "HTTPError: HTTP Error 403: Forbidden"
+      "status": "fresh",
+      "attempted_at": "2026-12-09T17:55:24+00:00"
     },
     "star_growth": {
       "status": "fresh",
-      "attempted_at": "2026-12-08T15:30:13+00:00"
+      "attempted_at": "2026-12-09T17:55:27+00:00"
     },
     "steam": {
       "status": "fresh",
-      "attempted_at": "2026-12-08T15:30:13+00:00"
+      "attempted_at": "2026-12-09T17:55:27+00:00"
     },
     "bangumi": {
       "status": "fresh",
-      "attempted_at": "2026-12-08T15:30:13+00:00"
+      "attempted_at": "2026-12-09T17:55:28+00:00"
     },
     "bilibili": {
-      "status": "stale",
-      "attempted_at": "2026-12-08T15:30:14+00:00",
-      "error": "AssertionError: Bilibili rejected anonymous request"
+      "status": "fresh",
+      "attempted_at": "2026-12-09T17:55:29+00:00"
     }
   }
 }
