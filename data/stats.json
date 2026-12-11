@@ -37,7 +37,7 @@
     "prs_merged": 11,
     "prs_closed_unmerged": 3
   },
-  "community_as_of": "2026-12-11",
+  "community_as_of": "2026-12-12",
   "steam": {
     "id": "76561198402274250",
     "url": "https://steamcommunity.com/profiles/76561198402274250/",
@@ -45,7 +45,7 @@
     "state": "offline",
     "member_since": "July 6, 2017",
     "privacy": "public",
-    "as_of": "2026-12-11",
+    "as_of": "2026-12-12",
     "level": 18,
     "games": 108,
     "badges": 13
@@ -53,7 +53,7 @@
   "bangumi": {
     "username": "hxwd94666",
     "url": "https://bgm.tv/user/hxwd94666",
-    "as_of": "2026-12-11",
+    "as_of": "2026-12-12",
     "subject_type": 2,
     "counts": {
       "1": 4,
@@ -69,16 +69,16 @@
     "url": "https://space.bilibili.com/436632831",
     "name": "\u98de\u884c\u5e93\u51af",
     "avatar_url": "https://i0.hdslb.com/bfs/face/21e43b46de5baef42ee4b65a032e4895bae5da7b.jpg",
-    "as_of": "2026-12-11",
+    "as_of": "2026-12-12",
     "source": "anonymous_public_api",
     "followers": 1167,
     "following": 41,
     "videos": 31,
-    "likes": 22187,
+    "likes": 22192,
     "level": 6
   },
   "star_growth": {
-    "as_of": "2026-12-11",
+    "as_of": "2026-12-12",
     "timezone": "GitHub-defined day buckets",
     "basis": "daily_star_count_snapshots",
     "daily_by_repo": {
@@ -203,10 +203,6 @@
     "received_30d": 2,
     "points_30d": [
       {
-        "date": "2026-11-12",
-        "count": 336
-      },
-      {
         "date": "2026-11-13",
         "count": 336
       },
@@ -320,6 +316,10 @@
       },
       {
         "date": "2026-12-11",
+        "count": 338
+      },
+      {
+        "date": "2026-12-12",
         "count": 338
       }
     ]
@@ -2330,28 +2330,28 @@
   "refresh": {
     "github": {
       "status": "stale",
-      "attempted_at": "2026-12-10T19:42:29+00:00",
-      "error": "RuntimeError: GraphQL: Something went wrong while executing your query on 2026-12-10T19:42:38Z. Please include `A80C:309A80:228CC:24492:6B1B00A6` when reporting this issue."
+      "attempted_at": "2026-12-11T20:53:07+00:00",
+      "error": "RuntimeError: GraphQL: Something went wrong while executing your query on 2026-12-11T20:53:16Z. Please include `2B9D:17D751:12078A:1C2F0E:6B1C62B4` when reporting this issue."
     },
     "community": {
       "status": "fresh",
-      "attempted_at": "2026-12-10T19:42:39+00:00"
+      "attempted_at": "2026-12-11T20:53:17+00:00"
     },
     "star_growth": {
       "status": "fresh",
-      "attempted_at": "2026-12-10T19:42:41+00:00"
+      "attempted_at": "2026-12-11T20:53:19+00:00"
     },
     "steam": {
       "status": "fresh",
-      "attempted_at": "2026-12-10T19:42:41+00:00"
+      "attempted_at": "2026-12-11T20:53:19+00:00"
     },
     "bangumi": {
       "status": "fresh",
-      "attempted_at": "2026-12-10T19:42:42+00:00"
+      "attempted_at": "2026-12-11T20:53:20+00:00"
     },
     "bilibili": {
       "status": "fresh",
-      "attempted_at": "2026-12-10T19:42:43+00:00"
+      "attempted_at": "2026-12-11T20:53:21+00:00"
     }
   }
 }
