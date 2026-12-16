@@ -69,12 +69,12 @@
     "url": "https://space.bilibili.com/436632831",
     "name": "\u98de\u884c\u5e93\u51af",
     "avatar_url": "https://i0.hdslb.com/bfs/face/21e43b46de5baef42ee4b65a032e4895bae5da7b.jpg",
-    "as_of": "2026-12-15",
+    "as_of": "2026-12-16",
     "source": "anonymous_public_api",
     "followers": 1167,
     "following": 41,
     "videos": 31,
-    "likes": 22196,
+    "likes": 22197,
     "level": 6
   },
   "star_growth": {
@@ -2330,8 +2330,8 @@
   "refresh": {
     "github": {
       "status": "stale",
-      "attempted_at": "2026-12-16T00:22:43+00:00",
-      "error": "RuntimeError: GraphQL: Something went wrong while executing your query on 2026-12-16T00:22:48Z. Please include `7C33:28C516:1528BE:3C7865:6B21D9D5` when reporting this issue."
+      "attempted_at": "2026-12-16T15:24:13+00:00",
+      "error": "RuntimeError: GraphQL: Something went wrong while executing your query on 2026-12-16T15:24:18Z. Please include `E463:22A7D4:16524AB:4006B5B:6B22AD1F` when reporting this issue."
     },
     "community": {
       "status": "fresh",
@@ -2350,9 +2350,8 @@
       "attempted_at": "2026-12-16T00:22:51+00:00"
     },
     "bilibili": {
-      "status": "stale",
-      "attempted_at": "2026-12-16T00:22:54+00:00",
-      "error": "AssertionError: Bilibili rejected anonymous request"
+      "status": "fresh",
+      "attempted_at": "2026-12-16T15:24:18+00:00"
     }
   }
 }
