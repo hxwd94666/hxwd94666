@@ -6,7 +6,9 @@ from urllib.request import Request, urlopen
 from urllib.parse import quote
 
 USER = 'hxwd94666'
+PROJECT_OWNER = 'NTE-tools'
 PROJECT = 'NTE-Drive-Calculator'
+EXTRA_REPOS = (f'{PROJECT_OWNER}/{PROJECT}',)
 
 def get(url, api=True, accept=None, authenticated=True):
     headers={'User-Agent':'WuDu-Profile','Accept':accept or ('application/vnd.github+json' if api else 'text/html')}
@@ -24,8 +26,8 @@ def pages(url):
         if len(batch)<100:return items
     raise RuntimeError('Pagination limit exceeded')
 
-CONTRIBUTIONS_QUERY='''query($from:DateTime!,$to:DateTime!){
-  viewer{contributionsCollection(from:$from,to:$to){
+CONTRIBUTIONS_QUERY='''query($login:String!,$from:DateTime!,$to:DateTime!){
+  user(login:$login){contributionsCollection(from:$from,to:$to){
     contributionCalendar{weeks{contributionDays{date contributionCount}}}
   }}
 }'''
@@ -47,8 +49,8 @@ def graphql(query,variables):
 
 def collect_contributions(today):
     """Year-to-date contribution days from the documented GraphQL calendar."""
-    data=graphql(CONTRIBUTIONS_QUERY,{'from':f'{today[:4]}-01-01T00:00:00Z','to':f'{today}T23:59:59Z'})
-    weeks=data['viewer']['contributionsCollection']['contributionCalendar']['weeks']
+    data=graphql(CONTRIBUTIONS_QUERY,{'login':USER,'from':f'{today[:4]}-01-01T00:00:00Z','to':f'{today}T23:59:59Z'})
+    weeks=data['user']['contributionsCollection']['contributionCalendar']['weeks']
     counts={day['date']:day['contributionCount'] for week in weeks for day in week['contributionDays']}
     end=dt.date.fromisoformat(today);cursor=dt.date.fromisoformat(f'{today[:4]}-01-01')
     days=[]
@@ -64,11 +66,20 @@ def collect_contributions(today):
     return days
 
 def collect_repos():
-    return [r for r in pages(f'https://api.github.com/users/{USER}/repos?type=owner') if not r['private']]
+    repos=[r for r in pages(f'https://api.github.com/users/{USER}/repos?type=owner') if not r['private']]
+    seen={r['full_name'].lower() for r in repos}
+    for full_name in EXTRA_REPOS:
+        if full_name.lower() in seen:
+            continue
+        repo=get(f'https://api.github.com/repos/{full_name}')
+        if not repo.get('private'):
+            repos.append(repo)
+            seen.add(repo['full_name'].lower())
+    return repos
 
 
 def collect_github(today, repos):
-    releases=[r for r in pages(f'https://api.github.com/repos/{USER}/{PROJECT}/releases') if not r['draft']]
+    releases=[r for r in pages(f'https://api.github.com/repos/{PROJECT_OWNER}/{PROJECT}/releases') if not r['draft']]
     days=collect_contributions(today)
     account_data=get(f'https://api.github.com/users/{USER}')
     account={k:account_data.get(k) for k in ['created_at','followers','following','public_repos','public_gists']}

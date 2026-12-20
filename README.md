@@ -22,12 +22,12 @@
   <source media="(prefers-color-scheme: light)" srcset="assets/cards/projects-light.svg">
   <img src="assets/cards/projects-light.svg" alt="projects" width="32%">
 </picture></a>
-<a href="https://github.com/hxwd94666/NTE-Drive-Calculator/releases"><picture>
+<a href="https://github.com/NTE-tools/NTE-Drive-Calculator/releases"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/cards/releases-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/cards/releases-light.svg">
   <img src="assets/cards/releases-light.svg" alt="releases" width="32%">
 </picture></a>
-<a href="https://github.com/hxwd94666/NTE-Drive-Calculator/stargazers"><picture>
+<a href="https://github.com/NTE-tools/NTE-Drive-Calculator/stargazers"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/cards/star-growth-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/cards/star-growth-light.svg">
   <img src="assets/cards/star-growth-light.svg" alt="star-growth" width="32%">
