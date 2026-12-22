@@ -15,7 +15,7 @@
       "NSIS": 539
     },
     "hxwd94666": {
-      "Python": 55793,
+      "Python": 56249,
       "HTML": 4609
     },
     "WW-Echo-Workshop": {
@@ -23,7 +23,7 @@
       "Rust": 244002
     },
     "NTE-Drive-Calculator": {
-      "Python": 20287433,
+      "Python": 21303034,
       "C++": 60533,
       "HTML": 29828,
       "PowerShell": 23942,
@@ -37,7 +37,7 @@
     "prs_merged": 11,
     "prs_closed_unmerged": 5
   },
-  "community_as_of": "2026-12-21",
+  "community_as_of": "2026-12-22",
   "steam": {
     "id": "76561198402274250",
     "url": "https://steamcommunity.com/profiles/76561198402274250/",
@@ -45,7 +45,7 @@
     "state": "offline",
     "member_since": "July 6, 2017",
     "privacy": "public",
-    "as_of": "2026-12-21",
+    "as_of": "2026-12-22",
     "level": 18,
     "games": 108,
     "badges": 13
@@ -69,16 +69,16 @@
     "url": "https://space.bilibili.com/436632831",
     "name": "\u98de\u884c\u5e93\u51af",
     "avatar_url": "https://i0.hdslb.com/bfs/face/21e43b46de5baef42ee4b65a032e4895bae5da7b.jpg",
-    "as_of": "2026-12-21",
+    "as_of": "2026-12-22",
     "source": "anonymous_public_api",
-    "followers": 1175,
+    "followers": 1176,
     "following": 41,
     "videos": 31,
-    "likes": 22234,
+    "likes": 22239,
     "level": 6
   },
   "star_growth": {
-    "as_of": "2026-12-21",
+    "as_of": "2026-12-22",
     "timezone": "GitHub-defined day buckets",
     "basis": "daily_star_count_snapshots",
     "daily_by_repo": {
@@ -204,10 +204,6 @@
     "received_30d": 35,
     "points_30d": [
       {
-        "date": "2026-11-22",
-        "count": 338
-      },
-      {
         "date": "2026-11-23",
         "count": 338
       },
@@ -322,6 +318,10 @@
       {
         "date": "2026-12-21",
         "count": 373
+      },
+      {
+        "date": "2026-12-22",
+        "count": 373
       }
     ]
   },
@@ -329,7 +329,7 @@
     "afdian": "https://afdian.com/a/hxwd94666"
   },
   "username": "hxwd94666",
-  "as_of": "2026-12-21",
+  "as_of": "2026-12-22",
   "repos": [
     {
       "name": "AutoTappo",
@@ -440,15 +440,15 @@
       "assets": [
         {
           "name": "d3d12.dll",
-          "download_count": 2
+          "download_count": 11
         },
         {
           "name": "nte-mod-loader.exe",
-          "download_count": 1
+          "download_count": 17
         },
         {
           "name": "NTE_Drive_Calc_Setup_2.5.0.exe",
-          "download_count": 29
+          "download_count": 238
         }
       ]
     },
@@ -460,7 +460,7 @@
       "assets": [
         {
           "name": "NTE_Drive_Calc_Setup_2.4.0.exe",
-          "download_count": 1472
+          "download_count": 1483
         }
       ]
     },
@@ -2468,32 +2468,38 @@
       "date": "2026-12-21",
       "count": 7,
       "level": 1
+    },
+    {
+      "date": "2026-12-22",
+      "count": 0,
+      "level": 0
     }
   ],
   "refresh": {
     "github": {
       "status": "fresh",
-      "attempted_at": "2026-12-20T17:06:41+00:00"
+      "attempted_at": "2026-12-22T11:36:30+00:00"
     },
     "community": {
       "status": "fresh",
-      "attempted_at": "2026-12-20T17:06:44+00:00"
+      "attempted_at": "2026-12-22T11:36:34+00:00"
     },
     "star_growth": {
       "status": "fresh",
-      "attempted_at": "2026-12-20T17:06:46+00:00"
+      "attempted_at": "2026-12-22T11:36:37+00:00"
     },
     "steam": {
       "status": "fresh",
-      "attempted_at": "2026-12-20T17:06:46+00:00"
+      "attempted_at": "2026-12-22T11:36:37+00:00"
     },
     "bangumi": {
-      "status": "fresh",
-      "attempted_at": "2026-12-20T17:06:46+00:00"
+      "status": "stale",
+      "attempted_at": "2026-12-22T11:36:37+00:00",
+      "error": "TimeoutError: The read operation timed out"
     },
     "bilibili": {
       "status": "fresh",
-      "attempted_at": "2026-12-20T17:06:47+00:00"
+      "attempted_at": "2026-12-22T11:37:07+00:00"
     }
   }
 }
