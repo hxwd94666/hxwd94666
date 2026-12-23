@@ -37,7 +37,7 @@
     "prs_merged": 11,
     "prs_closed_unmerged": 5
   },
-  "community_as_of": "2026-12-22",
+  "community_as_of": "2026-12-23",
   "steam": {
     "id": "76561198402274250",
     "url": "https://steamcommunity.com/profiles/76561198402274250/",
@@ -45,7 +45,7 @@
     "state": "offline",
     "member_since": "July 6, 2017",
     "privacy": "public",
-    "as_of": "2026-12-22",
+    "as_of": "2026-12-23",
     "level": 18,
     "games": 108,
     "badges": 13
@@ -78,7 +78,7 @@
     "level": 6
   },
   "star_growth": {
-    "as_of": "2026-12-22",
+    "as_of": "2026-12-23",
     "timezone": "GitHub-defined day buckets",
     "basis": "daily_star_count_snapshots",
     "daily_by_repo": {
@@ -204,10 +204,6 @@
     "received_30d": 35,
     "points_30d": [
       {
-        "date": "2026-11-23",
-        "count": 338
-      },
-      {
         "date": "2026-11-24",
         "count": 338
       },
@@ -322,6 +318,10 @@
       {
         "date": "2026-12-22",
         "count": 373
+      },
+      {
+        "date": "2026-12-23",
+        "count": 373
       }
     ]
   },
@@ -329,7 +329,7 @@
     "afdian": "https://afdian.com/a/hxwd94666"
   },
   "username": "hxwd94666",
-  "as_of": "2026-12-22",
+  "as_of": "2026-12-23",
   "repos": [
     {
       "name": "AutoTappo",
@@ -440,15 +440,15 @@
       "assets": [
         {
           "name": "d3d12.dll",
-          "download_count": 11
+          "download_count": 16
         },
         {
           "name": "nte-mod-loader.exe",
-          "download_count": 17
+          "download_count": 25
         },
         {
           "name": "NTE_Drive_Calc_Setup_2.5.0.exe",
-          "download_count": 238
+          "download_count": 387
         }
       ]
     },
@@ -460,7 +460,7 @@
       "assets": [
         {
           "name": "NTE_Drive_Calc_Setup_2.4.0.exe",
-          "download_count": 1483
+          "download_count": 1487
         }
       ]
     },
@@ -2473,33 +2473,39 @@
       "date": "2026-12-22",
       "count": 0,
       "level": 0
+    },
+    {
+      "date": "2026-12-23",
+      "count": 0,
+      "level": 0
     }
   ],
   "refresh": {
     "github": {
       "status": "fresh",
-      "attempted_at": "2026-12-22T11:36:30+00:00"
+      "attempted_at": "2026-12-23T11:28:43+00:00"
     },
     "community": {
       "status": "fresh",
-      "attempted_at": "2026-12-22T11:36:34+00:00"
+      "attempted_at": "2026-12-23T11:28:46+00:00"
     },
     "star_growth": {
       "status": "fresh",
-      "attempted_at": "2026-12-22T11:36:37+00:00"
+      "attempted_at": "2026-12-23T11:28:49+00:00"
     },
     "steam": {
       "status": "fresh",
-      "attempted_at": "2026-12-22T11:36:37+00:00"
+      "attempted_at": "2026-12-23T11:28:49+00:00"
     },
     "bangumi": {
       "status": "stale",
-      "attempted_at": "2026-12-22T11:36:37+00:00",
+      "attempted_at": "2026-12-23T11:28:50+00:00",
       "error": "TimeoutError: The read operation timed out"
     },
     "bilibili": {
-      "status": "fresh",
-      "attempted_at": "2026-12-22T11:37:07+00:00"
+      "status": "stale",
+      "attempted_at": "2026-12-23T11:29:39+00:00",
+      "error": "AssertionError: Bilibili rejected anonymous request"
     }
   }
 }
