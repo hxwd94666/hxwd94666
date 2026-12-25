@@ -37,7 +37,7 @@
     "prs_merged": 11,
     "prs_closed_unmerged": 5
   },
-  "community_as_of": "2026-12-24",
+  "community_as_of": "2026-12-25",
   "steam": {
     "id": "76561198402274250",
     "url": "https://steamcommunity.com/profiles/76561198402274250/",
@@ -45,7 +45,7 @@
     "state": "offline",
     "member_since": "July 6, 2017",
     "privacy": "public",
-    "as_of": "2026-12-24",
+    "as_of": "2026-12-25",
     "level": 18,
     "games": 108,
     "badges": 13
@@ -53,7 +53,7 @@
   "bangumi": {
     "username": "hxwd94666",
     "url": "https://bgm.tv/user/hxwd94666",
-    "as_of": "2026-12-24",
+    "as_of": "2026-12-25",
     "subject_type": 2,
     "counts": {
       "1": 4,
@@ -69,16 +69,16 @@
     "url": "https://space.bilibili.com/436632831",
     "name": "\u98de\u884c\u5e93\u51af",
     "avatar_url": "https://i0.hdslb.com/bfs/face/21e43b46de5baef42ee4b65a032e4895bae5da7b.jpg",
-    "as_of": "2026-12-24",
+    "as_of": "2026-12-25",
     "source": "anonymous_public_api",
-    "followers": 1176,
+    "followers": 1178,
     "following": 31,
     "videos": 31,
-    "likes": 22249,
+    "likes": 22252,
     "level": 6
   },
   "star_growth": {
-    "as_of": "2026-12-24",
+    "as_of": "2026-12-25",
     "timezone": "GitHub-defined day buckets",
     "basis": "daily_star_count_snapshots",
     "daily_by_repo": {
@@ -189,7 +189,8 @@
         "2026-10-16": 1,
         "2026-10-18": 2,
         "2026-12-21": 35,
-        "2026-12-24": 3
+        "2026-12-24": 3,
+        "2026-12-25": 1
       },
       "WW-Echo-Workshop": {
         "2026-10-19": 1,
@@ -201,13 +202,9 @@
         "2026-10-21": 34
       }
     },
-    "total": 376,
-    "received_30d": 38,
+    "total": 377,
+    "received_30d": 39,
     "points_30d": [
-      {
-        "date": "2026-11-25",
-        "count": 338
-      },
       {
         "date": "2026-11-26",
         "count": 338
@@ -323,6 +320,10 @@
       {
         "date": "2026-12-24",
         "count": 376
+      },
+      {
+        "date": "2026-12-25",
+        "count": 377
       }
     ]
   },
@@ -330,7 +331,7 @@
     "afdian": "https://afdian.com/a/hxwd94666"
   },
   "username": "hxwd94666",
-  "as_of": "2026-12-24",
+  "as_of": "2026-12-25",
   "repos": [
     {
       "name": "AutoTappo",
@@ -424,7 +425,7 @@
       "name": "NTE-Drive-Calculator",
       "full_name": "NTE-tools/NTE-Drive-Calculator",
       "fork": false,
-      "stargazers_count": 356,
+      "stargazers_count": 357,
       "forks_count": 23,
       "language": "Python",
       "html_url": "https://github.com/NTE-tools/NTE-Drive-Calculator",
@@ -441,15 +442,15 @@
       "assets": [
         {
           "name": "d3d12.dll",
-          "download_count": 24
+          "download_count": 28
         },
         {
           "name": "nte-mod-loader.exe",
-          "download_count": 34
+          "download_count": 40
         },
         {
           "name": "NTE_Drive_Calc_Setup_2.5.0.exe",
-          "download_count": 531
+          "download_count": 635
         }
       ]
     },
@@ -461,7 +462,7 @@
       "assets": [
         {
           "name": "NTE_Drive_Calc_Setup_2.4.0.exe",
-          "download_count": 1491
+          "download_count": 1493
         }
       ]
     },
@@ -2484,32 +2485,37 @@
       "date": "2026-12-24",
       "count": 0,
       "level": 0
+    },
+    {
+      "date": "2026-12-25",
+      "count": 0,
+      "level": 0
     }
   ],
   "refresh": {
     "github": {
       "status": "fresh",
-      "attempted_at": "2026-12-24T11:28:39+00:00"
+      "attempted_at": "2026-12-25T11:31:03+00:00"
     },
     "community": {
       "status": "fresh",
-      "attempted_at": "2026-12-24T11:28:42+00:00"
+      "attempted_at": "2026-12-25T11:31:07+00:00"
     },
     "star_growth": {
       "status": "fresh",
-      "attempted_at": "2026-12-24T11:28:44+00:00"
+      "attempted_at": "2026-12-25T11:31:09+00:00"
     },
     "steam": {
       "status": "fresh",
-      "attempted_at": "2026-12-24T11:28:44+00:00"
+      "attempted_at": "2026-12-25T11:31:09+00:00"
     },
     "bangumi": {
       "status": "fresh",
-      "attempted_at": "2026-12-24T11:28:45+00:00"
+      "attempted_at": "2026-12-25T11:31:09+00:00"
     },
     "bilibili": {
       "status": "fresh",
-      "attempted_at": "2026-12-24T11:28:46+00:00"
+      "attempted_at": "2026-12-25T11:31:10+00:00"
     }
   }
 }
