@@ -37,7 +37,7 @@
     "prs_merged": 11,
     "prs_closed_unmerged": 5
   },
-  "community_as_of": "2026-12-29",
+  "community_as_of": "2026-12-30",
   "steam": {
     "id": "76561198402274250",
     "url": "https://steamcommunity.com/profiles/76561198402274250/",
@@ -45,7 +45,7 @@
     "state": "offline",
     "member_since": "July 6, 2017",
     "privacy": "public",
-    "as_of": "2026-12-29",
+    "as_of": "2026-12-30",
     "level": 18,
     "games": 108,
     "badges": 13
@@ -78,7 +78,7 @@
     "level": 6
   },
   "star_growth": {
-    "as_of": "2026-12-29",
+    "as_of": "2026-12-30",
     "timezone": "GitHub-defined day buckets",
     "basis": "daily_star_count_snapshots",
     "daily_by_repo": {
@@ -192,7 +192,8 @@
         "2026-12-24": 3,
         "2026-12-25": 1,
         "2026-12-27": 1,
-        "2026-12-28": 3
+        "2026-12-28": 3,
+        "2026-12-30": 5
       },
       "WW-Echo-Workshop": {
         "2026-10-19": 1,
@@ -204,13 +205,9 @@
         "2026-10-21": 34
       }
     },
-    "total": 381,
-    "received_30d": 43,
+    "total": 386,
+    "received_30d": 48,
     "points_30d": [
-      {
-        "date": "2026-11-30",
-        "count": 338
-      },
       {
         "date": "2026-12-01",
         "count": 338
@@ -326,6 +323,10 @@
       {
         "date": "2026-12-29",
         "count": 381
+      },
+      {
+        "date": "2026-12-30",
+        "count": 386
       }
     ]
   },
@@ -333,7 +334,7 @@
     "afdian": "https://afdian.com/a/hxwd94666"
   },
   "username": "hxwd94666",
-  "as_of": "2026-12-29",
+  "as_of": "2026-12-30",
   "repos": [
     {
       "name": "AutoTappo",
@@ -427,7 +428,7 @@
       "name": "NTE-Drive-Calculator",
       "full_name": "NTE-tools/NTE-Drive-Calculator",
       "fork": false,
-      "stargazers_count": 361,
+      "stargazers_count": 366,
       "forks_count": 24,
       "language": "Python",
       "html_url": "https://github.com/NTE-tools/NTE-Drive-Calculator",
@@ -444,7 +445,7 @@
       "assets": [
         {
           "name": "d3d12.dll",
-          "download_count": 51
+          "download_count": 52
         },
         {
           "name": "nte-mod-loader.exe",
@@ -452,7 +453,7 @@
         },
         {
           "name": "NTE_Drive_Calc_Setup_2.5.0.exe",
-          "download_count": 943
+          "download_count": 1006
         }
       ]
     },
@@ -2512,32 +2513,38 @@
       "date": "2026-12-29",
       "count": 0,
       "level": 0
+    },
+    {
+      "date": "2026-12-30",
+      "count": 1,
+      "level": 1
     }
   ],
   "refresh": {
     "github": {
       "status": "fresh",
-      "attempted_at": "2026-12-29T12:32:36+00:00"
+      "attempted_at": "2026-12-30T11:52:47+00:00"
     },
     "community": {
       "status": "fresh",
-      "attempted_at": "2026-12-29T12:32:39+00:00"
+      "attempted_at": "2026-12-30T11:52:50+00:00"
     },
     "star_growth": {
       "status": "fresh",
-      "attempted_at": "2026-12-29T12:32:41+00:00"
+      "attempted_at": "2026-12-30T11:52:53+00:00"
     },
     "steam": {
       "status": "fresh",
-      "attempted_at": "2026-12-29T12:32:41+00:00"
+      "attempted_at": "2026-12-30T11:52:53+00:00"
     },
     "bangumi": {
-      "status": "fresh",
-      "attempted_at": "2026-12-29T12:32:42+00:00"
+      "status": "stale",
+      "attempted_at": "2026-12-30T11:52:53+00:00",
+      "error": "TimeoutError: The read operation timed out"
     },
     "bilibili": {
       "status": "stale",
-      "attempted_at": "2026-12-29T12:33:03+00:00",
+      "attempted_at": "2026-12-30T11:53:44+00:00",
       "error": "AssertionError: Bilibili rejected anonymous request"
     }
   }
